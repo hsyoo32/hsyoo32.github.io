@@ -158,9 +158,12 @@ const EDUCATION = [
 
 const HONORS = [
   { text: "Top Reviewer, NeurIPS 2026", date: "2026",
-    url: "https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-reviewer", linkText: "Top Reviewer" },
-  { text: "Excellent Reviewer, KDD 2025 Research Track", date: "2025",
-    url: "https://kdd.org/kdd2025/research-track-program-committee/", linkText: "Excellent Reviewer" },
+    links: { "Top Reviewer": "https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-reviewer" } },
+  { text: "Excellent Reviewer (Feb cycle) and Commendable Reviewer (Aug cycle), KDD 2025 Research Track", date: "2025",
+    links: {
+      "Excellent Reviewer": "https://kdd.org/kdd2025/research-track-program-committee/",
+      "Commendable Reviewer": "https://kdd.org/kdd2025/research-track-program-committee/#august_cycle",
+    } },
   { text: "NSF Student Travel Award, KDD 2025 and SIGIR 2025", date: "2025" },
   { text: "Summa Cum Laude, Hanyang University", date: "2020" },
   { text: "Academic Excellence Award (top 3% in CS), Hanyang University", date: "2017, 2018" },
