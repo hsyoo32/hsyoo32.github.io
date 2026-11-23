@@ -157,7 +157,8 @@ const EDUCATION = [
 ];
 
 const HONORS = [
-  { text: "Top Reviewer, NeurIPS 2026", date: "2026" },
+  { text: "Top Reviewer, NeurIPS 2026", date: "2026",
+    url: "https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-reviewer", linkText: "Top Reviewer" },
   { text: "Excellent Reviewer, KDD 2025 Research Track", date: "2025",
     url: "https://kdd.org/kdd2025/research-track-program-committee/", linkText: "Excellent Reviewer" },
   { text: "NSF Student Travel Award, KDD 2025 and SIGIR 2025", date: "2025" },
