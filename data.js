@@ -147,7 +147,7 @@ const EXPERIENCE = [
 ];
 
 const EDUCATION = [
-  { org: "University of Illinois Urbana-Champaign", logo: "uiuc.png", role: "Ph.D. in Computer Science", date: "Aug 2022 – Dec 2026",
+  { org: "University of Illinois Urbana-Champaign", logo: "uiuc.png", role: "Ph.D. in Computer Science", date: "Aug 2022 – Present",
     detail: "Advisor: Prof. Hanghang Tong." },
   { org: "Hanyang University", logo: "hanyang.png", place: "Seoul, South Korea", date: "Mar 2013 – Feb 2022",
     projects: [
