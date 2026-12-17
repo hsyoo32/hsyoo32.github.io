@@ -115,7 +115,11 @@ const TUTORIALS = [
   {
     title: "Cold-start Recommendation",
     authors: "Yuanchen Bei, Weizhi Zhang, Hyunsik Yoo, Dongqi Fu, Yinglong Xia, Hong Li, Philip S. Yu, Hanghang Tong",
-    venue: "IEEE BigData 2026", links: { PDF: "assets/cold-start-recommendation.pdf" },
+    venue: "IEEE BigData 2026",
+    links: {
+      PDF: "assets/cold-start-recommendation.pdf",
+      Webpage: "https://yuanchenbei.github.io/tutorial/bigdata2026/",
+    },
   },
   {
     title: "Continual Recommender Systems",
