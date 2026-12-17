@@ -17,11 +17,6 @@ const TAGS = ["Recommendation", "LLM", "Personalized LLMs", "Continual Learning"
 
 const PUBS = [
   {
-    title: "Instruction-Level Personalization for Prompt-Based Preference Prediction",
-    authors: "Hyunsik Yoo, Yuanchen Bei, Ting-Wei Li, Ruizhong Qiu, Xuying Ning, Wonbin Kweon, SeongKu Kang, Hanghang Tong",
-    venue: "Under review", tags: ["LLM", "Personalized LLMs"], links: {},
-  },
-  {
     title: "LODGE: A Conversational Travel Agent Benchmark with Grounded Goals and Controllable Difficulty",
     authors: "Wendy Wei*, Hyunsik Yoo*, Selen Uguroglu, Chun How Tan, Hanghang Tong, Yashar Mehdad, Gokhan Tur, Huiji Gao, Stephanie Moyerman",
     venue: "ICLR 2027", tags: ["LLM", "Agents", "Benchmark"], links: {},
