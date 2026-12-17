@@ -24,7 +24,7 @@ const PUBS = [
   {
     title: "LODGE: A Conversational Travel Agent Benchmark with Grounded Goals and Controllable Difficulty",
     authors: "Wendy Wei*, Hyunsik Yoo*, Selen Uguroglu, Chun How Tan, Hanghang Tong, Yashar Mehdad, Gokhan Tur, Huiji Gao, Stephanie Moyerman",
-    venue: "Under review", tags: ["LLM", "Agents", "Benchmark"], links: {},
+    venue: "ICLR 2027", tags: ["LLM", "Agents", "Benchmark"], links: {},
   },
   {
     title: "Rethinking Cold-Start Item Recommendation",
